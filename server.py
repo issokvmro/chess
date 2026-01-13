@@ -86,8 +86,9 @@ def solve():
 
 @app.route('/health', methods=['GET'])
 def health():
-    return jsonify({"status": "ok", "engine": engine is not None})
+    return jsonify({"status": "ok", "engine": engine_wrapper is not None})
 
 if __name__ == '__main__':
     print("Starting Flask Server on port 5000...")
-    app.run(port=5000, debug=True)
+    # Listen on 0.0.0.0 to allow access from local network (Linux/Remote)
+    app.run(host='0.0.0.0', port=5000)

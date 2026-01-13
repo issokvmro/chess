@@ -9,7 +9,11 @@ class ChessEngine:
                 "stockfish.exe",
                 "stockfish/stockfish.exe",
                 "bin/stockfish.exe",
-                r"C:\stockfish\stockfish.exe"
+                r"C:\stockfish\stockfish.exe",
+                "/usr/bin/stockfish",
+                "/usr/local/bin/stockfish",
+                "/usr/games/stockfish",
+                "./stockfish"
             ]
             for path in possible_paths:
                 if os.path.exists(path):
